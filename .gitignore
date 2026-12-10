@@ -3,3 +3,7 @@
 __pycache__/
 *.pyc
 .pytest_cache/
+problem_set/
+.problem_set
+.rule_cache.json
+.rule_cache.tmp
